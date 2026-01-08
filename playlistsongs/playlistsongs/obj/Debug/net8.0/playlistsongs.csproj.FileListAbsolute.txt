@@ -1,0 +1,15 @@
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\playlistsongs.exe
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\playlistsongs.deps.json
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\playlistsongs.runtimeconfig.json
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\playlistsongs.dll
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\playlistsongs.pdb
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.AssemblyInfo.cs
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.dll
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\refint\playlistsongs.dll
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.pdb
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\playlistsongs.genruntimeconfig.cache
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\obj\Debug\net8.0\ref\playlistsongs.dll
+C:\Users\USER\source\repos\playlistsongs\playlistsongs\bin\Debug\net8.0\songs_dataset.csv
